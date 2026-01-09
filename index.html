@@ -11,24 +11,57 @@
 
     <!-- Profile Section -->
     <section id="profile">
-        <p><strong>Name:</strong> <span id="name"></span></p>
-        <p><strong>Email:</strong> <span id="email"></span></p>
-        <p><strong>Education:</strong> <span id="education"></span></p>
+        <p><strong>Name:</strong> <span id="name">Maheshwar singh</span></p>
+        <p><strong>Email:</strong> <span id="email">2005singhmaheshwar@email.com</span></p>
+        <p><strong>Education:</strong> <span id="education">BCA</span></p>
     </section>
 
     <hr>
 
+    
     <!-- Search Section -->
-    <h2>Search Projects by Skill</h2>
-    <input type="text" id="skillInput" placeholder="Enter skill (e.g. python)">
-    <button onclick="globalSearch()">Search</button>
+<input type="text" id="searchInput" placeholder="Search skill or project">
+<button onclick="runSearch()">Search</button>
+
+<div id="searchResults"></div>
+
 
 
     <hr>
 
     <!-- Projects Section -->
     <h2>Projects</h2>
-    <ul id="projectsList"></ul>
+    <ul id="projectsList">
+
+        <li data-skills="mongodb javascript nodejs">
+            <strong>Ask Me – Q&A Platform</strong><br>
+            Fully working clone where users post questions and interact in a discussion forum.
+            <br>Technologies: MongoDB, REST API, JavaScript
+        </li>
+
+        <li data-skills="mongodb javascript">
+            <strong>Note Writing Application</strong><br>
+            Create, edit, and manage notes with persistent storage.
+            <br>Technologies: MongoDB, JavaScript
+        </li>
+
+        <li data-skills="python opencv html tailwind">
+            <strong>Employee Tracking Website</strong><br>
+            Face scanning system with daily and weekly time tracking.
+            <br>Technologies: Python, OpenCV, HTML, Tailwind CSS
+        </li>
+
+        <li data-skills="html css javascript backend">
+            <strong>Food Ordering Website</strong><br>
+            Frontend and backend features for ordering food online.
+        </li>
+
+        <li data-skills="python opencv machine-learning">
+            <strong>Face Recognition System</strong><br>
+            Security-focused face recognition using ML algorithms.
+        </li>
+
+    </ul>
 
     <script src="script.js"></script>
 </body>
